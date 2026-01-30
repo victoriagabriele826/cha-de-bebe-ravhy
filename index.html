@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chá de Bebê do Ravhy</title>
+  <style>
+    body {
+      font-family: 'Arial', Helvetica, sans-serif;
+      background: #eaf4fb;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 520px;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #5c8ec7;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #555;
+      line-height: 1.5;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      text-align: left;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      margin-top: 6px;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 20px;
+      background: #5c8ec7;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #4a78aa;
+    }
+    .whatsapp {
+      margin-top: 15px;
+      background: #25d366;
+    }
+    .whatsapp:hover {
+      background: #1ebe5d;
+    }
+    .info {
+      margin: 20px 0;
+      background: #f2f8fd;
+      padding: 15px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Substitua o src abaixo pelo caminho da imagem se necessário -->
+    <img src="convite.jpg" alt="Convite Chá de Bebê do Ravhy" />
+
+    <h1>Chá de Bebê do Ravhy 💙</h1>
+
+    <div class="info">
+      <p><strong>📅 Data:</strong> 08 de Março</p>
+      <p><strong>⏰ Horário:</strong> 14:00 horas</p>
+      <p><strong>📍 Local:</strong> Rua Rio Tietê, 1214 – Bairro Alto</p>
+      <p><strong>🎁 Sugestão de presente:</strong> Fralda + 1 mimo</p>
+    </div>
+
+    <p>Eu, Papai e Mamãe te esperamos com muito carinho! 🧸✨<br>
+    Por favor, confirme sua presença:</p>
+
+    <form action="https://formsubmit.co/victoriagabriele826@gmail.com" method="POST">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="presenca">Você poderá comparecer?</label>
+      <select id="presenca" name="presenca" required>
+        <option value="">Selecione</option>
+        <option value="Sim">Sim, estarei presente</option>
+        <option value="Não">Não poderei comparecer</option>
+      </select>
+
+      <label for="mensagem">Mensagem (opcional)</label>
+      <textarea id="mensagem" name="mensagem" rows="3"></textarea>
+
+      <button type="submit">Confirmar Presença</button>
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Confirmação de Presença - Chá de Bebê do Ravhy">
+    </form>
+
+    <a href="https://wa.me/?text=Oi!%20Confirmo%20minha%20presença%20no%20chá%20de%20bebê%20do%20Ravhy!" target="_blank">
+      <button class="whatsapp">Confirmar pelo WhatsApp 💬</button>
+    </a>
+
+  </div>
+</body>
+</html>
